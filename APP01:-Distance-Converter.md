@@ -41,7 +41,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ![Activity Diagram](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/activity%20diagram%20app01.png)
 ### Class Diagram
-(https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/class%20diagram%20app01.png)
+![Class Diagram](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/class%20diagram%20app01.png)
 
 
 ## Required Screen Shots
