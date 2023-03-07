@@ -47,7 +47,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
+
 
 ![Screen Shot](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app01-test.jpg.png)
 ### Screen Shot 2 
