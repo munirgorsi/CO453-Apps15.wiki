@@ -52,21 +52,9 @@ One Sample Conversion with valid data
 ![Screen Shot](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app01-test.jpg.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
-### Screen Shot 3
-Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-### Screen Shot 4
-Screen shots showing that the outstanding features are working
+![Screen Shot](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/Invalid%20data.png)
 
-## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app01-test.jpg.png)
-
-*This screen shot needs replacing by the students own unit testing*
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
