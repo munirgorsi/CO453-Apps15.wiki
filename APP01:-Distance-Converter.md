@@ -74,9 +74,9 @@ Entering an invalid distance.
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Invalid Entry|Correct |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. Need mobile app for mobile devices
+2. Graphical User Interface.
+3. program may run many times.
+4. Work on UI
+5. improve the code metrics for the App user.
