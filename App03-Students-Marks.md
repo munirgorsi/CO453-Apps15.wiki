@@ -34,6 +34,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/App03%201st%20ScreentShot%20by%20Munir.png)
 #### Select choice 1 and Input Marks
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/App03%202nd%20ScreentShot%20by%20Munir.png)
+#### Select choice 2 Output Marks with Grades and Class
+![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/App03%203rd%20ScreentShot%20by%20Munir.png)
 
 ### Results of Unit Testing
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/unit%20testing%20for%20app03.png)
