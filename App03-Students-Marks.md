@@ -39,8 +39,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/unit%20testing%20for%20app03.png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The app need to be improved by including a GUI with menus to input mark data in any order.
+2. App could store marks in a database and able to be changed and presented through that framework to other platform.
+3. App should do edit the marks.
+4. Able to do each student profile individually with marks and grades.
+5. Mobile base application for students marks system.
