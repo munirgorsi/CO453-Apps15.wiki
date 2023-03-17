@@ -29,9 +29,9 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram 
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/uml%20class%20diagram%20app03.png)
 ## Testing
-![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app03%20testing%20unit.png)
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
+#### 3 App Choice and selection of choice 3
+![App03]
 
 ![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
 
