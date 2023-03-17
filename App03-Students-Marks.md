@@ -30,10 +30,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/uml%20class%20diagram%20app03.png)
 ## Testing
 ### Console Screen Shot
-#### 3 App Choice and selection of choice 3
+#### 3 App Choices and selection of choice 3
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/App03%201st%20ScreentShot%20by%20Munir.png)
-
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+#### Select choice 1 and Input Marks
+![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/App03%202nd%20ScreentShot%20by%20Munir.png)
 
 ### Results of Unit Testing
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/unit%20testing%20for%20app03.png)
