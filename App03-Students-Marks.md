@@ -46,7 +46,6 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing
 ![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/unit%20testing%20for%20app03.png)
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 1. The app need to be improved by including a GUI with menus to input mark data in any order.
 2. App could store marks in a database and able to be changed and presented through that framework to other platform.
 3. App should do edit the marks.
