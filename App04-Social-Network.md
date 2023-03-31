@@ -34,7 +34,8 @@ The user can:-
 
 ![Class Diagram](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/Class%20Diagram%20App04.png)
 ## Testing
-*Just add a screen shot of the 9 features listed*
+1: Posting a message post:
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
