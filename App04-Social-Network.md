@@ -29,7 +29,7 @@ The user can:-
 10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram 
-*to be inserted by the student*
+![Case Diagram](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/Case%20Diagram%20App04.png)
 ### UML: Class Diagram
 
 ![Class Diagram](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/Class%20Diagram%20App04.png)
