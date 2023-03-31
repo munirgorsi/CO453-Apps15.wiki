@@ -38,9 +38,9 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Option to follow specific users.
+2. new user set up account.
+3. Share post option.
+4. option to cancel a choice
+5. web version in the future.
 
