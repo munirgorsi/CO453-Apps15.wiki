@@ -43,6 +43,15 @@ The user can:-
 
 ### 3:Removing Post:
 ![test4](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test4.png)
+### 4: Add comments: 
+![test5](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test5.png)
+### 5: Display All Posts:
+![test6] (https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test6.png)
+### 6:Like Posts:
+![test7](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test7.png)
+### 7: Display By Author:
+![test8](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test8.png)
+
 ## Evaluation
 
 1. Option to follow specific users.
