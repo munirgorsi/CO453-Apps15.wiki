@@ -34,14 +34,14 @@ The user can:-
 
 ![Class Diagram](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/Class%20Diagram%20App04.png)
 ## Testing
-1: Posting a message post:
+### 1: Posting a message post:
 ![test1](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test1.png)
 ![test2](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test2.png)
 
-2: Posting a photo post:
+### 2: Posting a photo post:
 ![test3](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test3.png)
 
-3:Removing Post:
+### 3:Removing Post:
 ![test4](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test4.png)
 ## Evaluation
 
