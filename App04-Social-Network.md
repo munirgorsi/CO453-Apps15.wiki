@@ -35,7 +35,8 @@ The user can:-
 ![Class Diagram](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/Class%20Diagram%20App04.png)
 ## Testing
 1: Posting a message post:
-
+![test1](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test1.png)
+![test2](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app04.test2.png)
 ## Evaluation
 
 1. Option to follow specific users.
