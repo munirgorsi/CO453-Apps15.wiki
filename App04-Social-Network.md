@@ -37,7 +37,7 @@ The user can:-
 1: Posting a message post:
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
+
 1. Option to follow specific users.
 2. new user set up account.
 3. Share post option.
