@@ -11,3 +11,4 @@ The object of this game is for the player to collect as many coins as possible b
 7. If the enemy collides with the player the player looses one of their three lives.
 8. If all three player lives are lost the game ends.
 ## Case Diagram
+![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/Case%20Diagram%20for%20app03.png)
