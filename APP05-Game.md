@@ -10,3 +10,4 @@ The object of this game is for the player to collect as many coins as possible b
 6. An enemy will move across the play area from left to right and back again.  At each edge of the play area the enemy is moved so that they are in line with the player.
 7. If the enemy collides with the player the player looses one of their three lives.
 8. If all three player lives are lost the game ends.
+## Case Diagram
