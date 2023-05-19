@@ -11,4 +11,29 @@ The object of this game is for the player to collect as many coins as possible b
 7. If the enemy collides with the player the player looses one of their three lives.
 8. If all three player lives are lost the game ends.
 ## Case Diagram
-![App03](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app%2005%20case%20diagram.png%20.png)
+![App05](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/app%2005%20case%20diagram.png%20.png)
+
+# # Gaming Examples:- 
+![App05](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/game%20img%201.png)
+
+1.  This is the example of the start game 
+
+![App05](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/game%20img%202.png)
+
+2. This is the example of the score increasing, when player is collecting the 3 different coins.
+
+![App05](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/game%20img%203.png)
+
+3.This is the example of player which is Mario dies from the rocket collision.
+
+![App05](https://github.com/munirgorsi/CO453-Apps15/blob/master/ConsoleAppProject/Images/game%20img%204.png)
+
+4.This is the example of the game lose as we have inserted the code but it it not working.
+
+Evaluation
+1. Need to write game over message.
+2. Need to Add play and Pause button for Music to run or stop according to player 
+3. Need to Add play Tutorial page where is demonstrates how game works
+4. Try to make game a bit smooth.
+5. Try to make ending of the game a bit more better where game totally stops. 
+
