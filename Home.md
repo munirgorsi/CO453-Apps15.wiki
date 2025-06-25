@@ -1,4 +1,4 @@
-# Student Name ID: Muhammad Munir 22202969
+# Student Name ID: Muhammad Munir 
 
 ## Course: BSc Cyber Security
 Cyber security is always the subject of interesting for me. There’s so many different areas of cyber security. I also really enjoy the fact that by doing my course I can not only help find evidence of a crime but I can help to prevent it.
